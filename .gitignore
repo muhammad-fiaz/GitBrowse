@@ -13,8 +13,6 @@ node_modules
 Thumbs.db
 
 # Env
-.env
-.env.*
 !.env.example
 !.env.test
 
@@ -24,3 +22,4 @@ vite.config.ts.timestamp-*
 
 # Paraglide
 src/lib/paraglide
+config.bat
